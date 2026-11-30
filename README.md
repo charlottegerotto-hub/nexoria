@@ -49,7 +49,7 @@ Pour les tests e2e, installer une fois le navigateur : `npx playwright install c
 Le build est un site statique (`dist/`) avec des chemins relatifs (`base: './'`) : il fonctionne à la racine d'un domaine comme dans un sous-dossier.
 
 - **Cloudflare Pages / Netlify** : commande de build `npm run build`, dossier de sortie `dist`.
-- **GitHub Pages** : publier le contenu de `dist/` (par exemple avec une action qui exécute `npm ci && npm run build`).
+- **GitHub Pages** (en place) : le workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) vérifie (lint, tests), construit et publie le jeu à chaque envoi sur `main`. Version en ligne : https://charlottegerotto-hub.github.io/nexoria/
 - **Vercel** : préréglage « Vite », sortie `dist`.
 
 HTTPS est nécessaire pour le service worker et l'installation (tous ces hébergeurs le fournissent). Aucun backend ni variable d'environnement n'est requis.
