@@ -1,0 +1,1354 @@
+{
+  "generatedBy": "scripts/simulate.ts",
+  "deterministic": true,
+  "quick": false,
+  "horizonDays": 240,
+  "trajectoriesPerProfile": 10000,
+  "totalTrajectories": 40000,
+  "config": {
+    "rates": {
+      "common": 0.45,
+      "rare": 0.3,
+      "epic": 0.18,
+      "legendary": 0.06,
+      "mythic": 0.01
+    },
+    "pity": {
+      "epic": 10,
+      "legendary": 40,
+      "mythic": 100
+    },
+    "duplicateFragments": {
+      "common": 5,
+      "rare": 15,
+      "epic": 40,
+      "legendary": 100,
+      "mythic": 250
+    },
+    "craftCost": {
+      "common": 60,
+      "rare": 160,
+      "epic": 400,
+      "legendary": 900,
+      "mythic": 1800
+    }
+  },
+  "combat": {
+    "battles": 3000,
+    "level": 10,
+    "actions": {
+      "p10": 60,
+      "median": 81,
+      "p90": 120,
+      "mean": 86.41
+    },
+    "rounds": {
+      "median": 11,
+      "p90": 16
+    },
+    "estSecondsAtX1": {
+      "median": 49,
+      "p90": 72
+    },
+    "drawRate": 0,
+    "sideAWinRate": 0.48,
+    "heroWinRate": {
+      "sol_aureon": {
+        "picks": 1082,
+        "winRate": 0.47
+      },
+      "sol_lysandre": {
+        "picks": 716,
+        "winRate": 0.46
+      },
+      "sol_seraphine": {
+        "picks": 1084,
+        "winRate": 0.48
+      },
+      "sol_helior": {
+        "picks": 747,
+        "winRate": 0.45
+      },
+      "aby_nyx": {
+        "picks": 752,
+        "winRate": 0.58
+      },
+      "aby_morwen": {
+        "picks": 692,
+        "winRate": 0.46
+      },
+      "aby_kael": {
+        "picks": 1079,
+        "winRate": 0.5
+      },
+      "aby_vesperine": {
+        "picks": 698,
+        "winRate": 0.5
+      },
+      "syl_ronceval": {
+        "picks": 1073,
+        "winRate": 0.46
+      },
+      "syl_mycelia": {
+        "picks": 690,
+        "winRate": 0.49
+      },
+      "syl_faelis": {
+        "picks": 728,
+        "winRate": 0.57
+      },
+      "syl_orm": {
+        "picks": 727,
+        "winRate": 0.6
+      },
+      "for_bastion": {
+        "picks": 1071,
+        "winRate": 0.51
+      },
+      "for_vex": {
+        "picks": 1094,
+        "winRate": 0.57
+      },
+      "for_aria": {
+        "picks": 730,
+        "winRate": 0.45
+      },
+      "for_orea": {
+        "picks": 705,
+        "winRate": 0.52
+      },
+      "pri_ignis": {
+        "picks": 724,
+        "winRate": 0.48
+      },
+      "pri_zephyrine": {
+        "picks": 676,
+        "winRate": 0.55
+      },
+      "pri_tordak": {
+        "picks": 1135,
+        "winRate": 0.55
+      },
+      "pri_astrae": {
+        "picks": 674,
+        "winRate": 0.47
+      },
+      "chr_tic": {
+        "picks": 736,
+        "winRate": 0.43
+      },
+      "chr_ilyane": {
+        "picks": 712,
+        "winRate": 0.46
+      },
+      "chr_selene": {
+        "picks": 693,
+        "winRate": 0.55
+      },
+      "chr_aevum": {
+        "picks": 1094,
+        "winRate": 0.54
+      },
+      "sol_lumis": {
+        "picks": 717,
+        "winRate": 0.54
+      },
+      "sol_vestalis": {
+        "picks": 724,
+        "winRate": 0.48
+      },
+      "aby_sombrelune": {
+        "picks": 685,
+        "winRate": 0.44
+      },
+      "aby_gorgath": {
+        "picks": 1067,
+        "winRate": 0.49
+      },
+      "syl_lianne": {
+        "picks": 676,
+        "winRate": 0.43
+      },
+      "syl_brakk": {
+        "picks": 1072,
+        "winRate": 0.48
+      },
+      "for_rivet": {
+        "picks": 710,
+        "winRate": 0.56
+      },
+      "for_volta": {
+        "picks": 680,
+        "winRate": 0.52
+      },
+      "pri_basalte": {
+        "picks": 1054,
+        "winRate": 0.47
+      },
+      "pri_ondine": {
+        "picks": 695,
+        "winRate": 0.49
+      },
+      "chr_varek": {
+        "picks": 1115,
+        "winRate": 0.46
+      },
+      "chr_ombline": {
+        "picks": 693,
+        "winRate": 0.43
+      }
+    },
+    "factionWinRate": {
+      "solariens": {
+        "teams": 1146,
+        "winRate": 0.49
+      },
+      "abyssaux": {
+        "teams": 1073,
+        "winRate": 0.51
+      },
+      "sylvains": {
+        "teams": 1081,
+        "winRate": 0.53
+      },
+      "forges": {
+        "teams": 1110,
+        "winRate": 0.57
+      },
+      "primordiaux": {
+        "teams": 1122,
+        "winRate": 0.55
+      },
+      "chroniques": {
+        "teams": 1132,
+        "winRate": 0.52
+      }
+    },
+    "monoVsMixed": {
+      "monoTeams": 798,
+      "monoWinRate": 0.62,
+      "monoVsSynergisedMixed": 0.51
+    },
+    "rarity": {
+      "randomLowVsHigh": {
+        "battles": 600,
+        "lowWinRate": 0.44
+      },
+      "bestLowVsBestHigh": {
+        "battles": 150,
+        "lowWinRate": 0.46,
+        "bestLow": [
+          [
+            "for_vex",
+            "syl_mycelia",
+            "aby_nyx",
+            "pri_basalte",
+            "for_rivet"
+          ],
+          [
+            "for_vex",
+            "chr_ombline",
+            "sol_aureon",
+            "sol_lumis",
+            "aby_nyx"
+          ],
+          [
+            "sol_aureon",
+            "for_rivet",
+            "aby_morwen",
+            "aby_nyx",
+            "sol_lysandre"
+          ],
+          [
+            "for_bastion",
+            "sol_lumis",
+            "for_vex",
+            "syl_ronceval",
+            "for_rivet"
+          ],
+          [
+            "for_bastion",
+            "aby_morwen",
+            "for_vex",
+            "aby_nyx",
+            "pri_zephyrine"
+          ]
+        ],
+        "bestHigh": [
+          [
+            "for_orea",
+            "syl_orm",
+            "for_vex",
+            "syl_faelis",
+            "syl_ronceval"
+          ],
+          [
+            "sol_vestalis",
+            "chr_aevum",
+            "syl_ronceval",
+            "chr_tic",
+            "aby_vesperine"
+          ],
+          [
+            "syl_orm",
+            "for_orea",
+            "for_bastion",
+            "chr_selene",
+            "sol_helior"
+          ],
+          [
+            "chr_aevum",
+            "for_orea",
+            "for_vex",
+            "syl_ronceval",
+            "syl_faelis"
+          ],
+          [
+            "chr_aevum",
+            "sol_vestalis",
+            "aby_kael",
+            "syl_orm",
+            "aby_nyx"
+          ]
+        ]
+      }
+    },
+    "synergyCountWinRate": {
+      "0": {
+        "teams": 6,
+        "winRate": 0.33
+      },
+      "1": {
+        "teams": 316,
+        "winRate": 0.34
+      },
+      "2": {
+        "teams": 1709,
+        "winRate": 0.45
+      },
+      "3+": {
+        "teams": 3969,
+        "winRate": 0.53
+      }
+    }
+  },
+  "economy": [
+    {
+      "profile": "casual",
+      "assumptions": {
+        "id": "casual",
+        "playChance": 0.45,
+        "battlesPerDay": 3,
+        "stagesPerDay": 2,
+        "dailyChance": 0.6,
+        "dailyTierEssence": 50,
+        "objectivesChance": 0.5,
+        "expeditionChance": 0.1,
+        "towerFloorsPerDay": 0
+      },
+      "trajectories": 10000,
+      "collection": {
+        "day1": {
+          "mean": 8.72,
+          "p10": 7,
+          "median": 9,
+          "p90": 10
+        },
+        "day7": {
+          "mean": 11.52,
+          "p10": 9,
+          "median": 11,
+          "p90": 14
+        },
+        "day14": {
+          "mean": 15.46,
+          "p10": 12,
+          "median": 16,
+          "p90": 19
+        },
+        "day30": {
+          "mean": 21.79,
+          "p10": 18,
+          "median": 22,
+          "p90": 26
+        },
+        "day60": {
+          "mean": 28.43,
+          "p10": 26,
+          "median": 28,
+          "p90": 31
+        },
+        "day90": {
+          "mean": 31.61,
+          "p10": 29,
+          "median": 32,
+          "p90": 34
+        },
+        "day180": {
+          "mean": 35.46,
+          "p10": 34,
+          "median": 36,
+          "p90": 36
+        }
+      },
+      "essenceUnspent": {
+        "day30": {
+          "mean": 87.08,
+          "p10": 16,
+          "median": 79,
+          "p90": 154
+        },
+        "day90": {
+          "mean": 82.27,
+          "p10": 14,
+          "median": 76,
+          "p90": 140
+        },
+        "day180": {
+          "mean": 312.16,
+          "p10": 29,
+          "median": 156,
+          "p90": 708
+        },
+        "day240": {
+          "mean": 568.1,
+          "p10": 93,
+          "median": 543,
+          "p90": 1130
+        }
+      },
+      "fragmentsUnspent": {
+        "day30": {
+          "mean": 210.97,
+          "p10": 113,
+          "median": 213,
+          "p90": 300
+        },
+        "day90": {
+          "mean": 695.52,
+          "p10": 381,
+          "median": 674,
+          "p90": 1088
+        },
+        "day180": {
+          "mean": 616.24,
+          "p10": 105,
+          "median": 439,
+          "p90": 1471
+        },
+        "day240": {
+          "mean": 500.47,
+          "p10": 60,
+          "median": 281,
+          "p90": 1301
+        }
+      },
+      "resonance": {
+        "day7": {
+          "mean": 6.57,
+          "p10": 5,
+          "median": 7,
+          "p90": 8
+        },
+        "day30": {
+          "mean": 10.68,
+          "p10": 9,
+          "median": 11,
+          "p90": 12
+        },
+        "day90": {
+          "mean": 13.8,
+          "p10": 13,
+          "median": 14,
+          "p90": 15
+        },
+        "day180": {
+          "mean": 17.89,
+          "p10": 14,
+          "median": 17,
+          "p90": 23
+        }
+      },
+      "timeToFirstLegendary": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 8,
+        "p90": 30
+      },
+      "timeToChosenHero": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 27,
+        "p90": 112
+      },
+      "timeToFirstFullFactionSynergy": {
+        "reachedShare": 1,
+        "p10": 3,
+        "median": 11,
+        "p90": 20
+      },
+      "timeToCompleteFaction": {
+        "solariens": {
+          "reachedShare": 0.99,
+          "p10": 60,
+          "median": 126,
+          "p90": 190
+        },
+        "abyssaux": {
+          "reachedShare": 0.99,
+          "p10": 66,
+          "median": 126,
+          "p90": 190
+        },
+        "sylvains": {
+          "reachedShare": 1,
+          "p10": 40,
+          "median": 79,
+          "p90": 144
+        },
+        "forges": {
+          "reachedShare": 1,
+          "p10": 39,
+          "median": 80,
+          "p90": 145
+        },
+        "primordiaux": {
+          "reachedShare": 1,
+          "p10": 42,
+          "median": 81,
+          "p90": 143
+        },
+        "chroniques": {
+          "reachedShare": 0.99,
+          "p10": 67,
+          "median": 126,
+          "p90": 190
+        }
+      },
+      "timeToFullCollection": {
+        "reachedShare": 0.97,
+        "p10": 123,
+        "median": 168,
+        "p90": 216
+      },
+      "pullsPerPlayer": {
+        "mean": 176.4
+      },
+      "duplicateRate": 0.86,
+      "pullsBeforeComplete": 176.4,
+      "pityActivationPerPull": {
+        "epic": 0.0183,
+        "legendary": 0.0028,
+        "mythic": 0.0043
+      },
+      "craftedPerPlayer": 6.8,
+      "bottleneckProbability": {
+        "droughtOver7PlayDays": 0.96,
+        "droughtOver14PlayDays": 0.69
+      },
+      "ownedAtDay30Probability": {
+        "sol_aureon": 1,
+        "sol_lysandre": 0.72,
+        "sol_seraphine": 1,
+        "sol_helior": 0.29,
+        "aby_nyx": 1,
+        "aby_morwen": 0.69,
+        "aby_kael": 0.48,
+        "aby_vesperine": 0.1,
+        "syl_ronceval": 1,
+        "syl_mycelia": 0.67,
+        "syl_faelis": 0.48,
+        "syl_orm": 0.29,
+        "for_bastion": 0.99,
+        "for_vex": 0.66,
+        "for_aria": 0.48,
+        "for_orea": 0.28,
+        "pri_ignis": 1,
+        "pri_zephyrine": 0.65,
+        "pri_tordak": 0.49,
+        "pri_astrae": 0.29,
+        "chr_tic": 1,
+        "chr_ilyane": 0.64,
+        "chr_selene": 0.48,
+        "chr_aevum": 0.11,
+        "sol_lumis": 0.99,
+        "sol_vestalis": 0.1,
+        "aby_sombrelune": 0.98,
+        "aby_gorgath": 0.29,
+        "syl_lianne": 0.64,
+        "syl_brakk": 0.48,
+        "for_rivet": 0.97,
+        "for_volta": 0.48,
+        "pri_basalte": 0.65,
+        "pri_ondine": 0.48,
+        "chr_varek": 0.28,
+        "chr_ombline": 0.64
+      }
+    },
+    {
+      "profile": "regular",
+      "assumptions": {
+        "id": "regular",
+        "playChance": 0.85,
+        "battlesPerDay": 8,
+        "stagesPerDay": 3,
+        "dailyChance": 0.9,
+        "dailyTierEssence": 150,
+        "objectivesChance": 0.85,
+        "expeditionChance": 0.4,
+        "towerFloorsPerDay": 0.5
+      },
+      "trajectories": 10000,
+      "collection": {
+        "day1": {
+          "mean": 9.26,
+          "p10": 8,
+          "median": 9,
+          "p90": 11
+        },
+        "day7": {
+          "mean": 18.32,
+          "p10": 15,
+          "median": 18,
+          "p90": 21
+        },
+        "day14": {
+          "mean": 25.13,
+          "p10": 22,
+          "median": 25,
+          "p90": 28
+        },
+        "day30": {
+          "mean": 31.51,
+          "p10": 29,
+          "median": 32,
+          "p90": 34
+        },
+        "day60": {
+          "mean": 35.58,
+          "p10": 35,
+          "median": 36,
+          "p90": 36
+        },
+        "day90": {
+          "mean": 36,
+          "p10": 36,
+          "median": 36,
+          "p90": 36
+        },
+        "day180": {
+          "mean": 36,
+          "p10": 36,
+          "median": 36,
+          "p90": 36
+        }
+      },
+      "essenceUnspent": {
+        "day30": {
+          "mean": 82.17,
+          "p10": 13,
+          "median": 71,
+          "p90": 139
+        },
+        "day90": {
+          "mean": 1084.9,
+          "p10": 201,
+          "median": 917,
+          "p90": 2301
+        },
+        "day180": {
+          "mean": 15437.42,
+          "p10": 9631,
+          "median": 15521,
+          "p90": 21217
+        },
+        "day240": {
+          "mean": 33731.3,
+          "p10": 27762,
+          "median": 33801,
+          "p90": 39700
+        }
+      },
+      "fragmentsUnspent": {
+        "day30": {
+          "mean": 697.57,
+          "p10": 408,
+          "median": 682,
+          "p90": 1063
+        },
+        "day90": {
+          "mean": 626.15,
+          "p10": 152,
+          "median": 424,
+          "p90": 1427
+        },
+        "day180": {
+          "mean": 1476.7,
+          "p10": 989,
+          "median": 1284,
+          "p90": 2279
+        },
+        "day240": {
+          "mean": 2037.97,
+          "p10": 1546,
+          "median": 1849,
+          "p90": 2842
+        }
+      },
+      "resonance": {
+        "day7": {
+          "mean": 11.25,
+          "p10": 10,
+          "median": 11,
+          "p90": 12
+        },
+        "day30": {
+          "mean": 18.91,
+          "p10": 18,
+          "median": 19,
+          "p90": 20
+        },
+        "day90": {
+          "mean": 30.97,
+          "p10": 30,
+          "median": 31,
+          "p90": 32
+        },
+        "day180": {
+          "mean": 42.43,
+          "p10": 42,
+          "median": 42,
+          "p90": 43
+        }
+      },
+      "timeToFirstLegendary": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 3,
+        "p90": 11
+      },
+      "timeToChosenHero": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 10,
+        "p90": 38
+      },
+      "timeToFirstFullFactionSynergy": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 4,
+        "p90": 7
+      },
+      "timeToCompleteFaction": {
+        "solariens": {
+          "reachedShare": 1,
+          "p10": 21,
+          "median": 43,
+          "p90": 62
+        },
+        "abyssaux": {
+          "reachedShare": 1,
+          "p10": 23,
+          "median": 43,
+          "p90": 61
+        },
+        "sylvains": {
+          "reachedShare": 1,
+          "p10": 14,
+          "median": 27,
+          "p90": 48
+        },
+        "forges": {
+          "reachedShare": 1,
+          "p10": 14,
+          "median": 27,
+          "p90": 48
+        },
+        "primordiaux": {
+          "reachedShare": 1,
+          "p10": 15,
+          "median": 28,
+          "p90": 48
+        },
+        "chroniques": {
+          "reachedShare": 1,
+          "p10": 24,
+          "median": 43,
+          "p90": 61
+        }
+      },
+      "timeToFullCollection": {
+        "reachedShare": 1,
+        "p10": 43,
+        "median": 56,
+        "p90": 69
+      },
+      "pullsPerPlayer": {
+        "mean": 176.1
+      },
+      "duplicateRate": 0.86,
+      "pullsBeforeComplete": 176.1,
+      "pityActivationPerPull": {
+        "epic": 0.0184,
+        "legendary": 0.0028,
+        "mythic": 0.0043
+      },
+      "craftedPerPlayer": 7,
+      "bottleneckProbability": {
+        "droughtOver7PlayDays": 0.76,
+        "droughtOver14PlayDays": 0.17
+      },
+      "ownedAtDay30Probability": {
+        "sol_aureon": 1,
+        "sol_lysandre": 1,
+        "sol_seraphine": 1,
+        "sol_helior": 0.67,
+        "aby_nyx": 1,
+        "aby_morwen": 1,
+        "aby_kael": 0.97,
+        "aby_vesperine": 0.29,
+        "syl_ronceval": 1,
+        "syl_mycelia": 1,
+        "syl_faelis": 0.96,
+        "syl_orm": 0.68,
+        "for_bastion": 1,
+        "for_vex": 1,
+        "for_aria": 0.96,
+        "for_orea": 0.68,
+        "pri_ignis": 1,
+        "pri_zephyrine": 1,
+        "pri_tordak": 0.95,
+        "pri_astrae": 0.67,
+        "chr_tic": 1,
+        "chr_ilyane": 1,
+        "chr_selene": 0.94,
+        "chr_aevum": 0.3,
+        "sol_lumis": 1,
+        "sol_vestalis": 0.29,
+        "aby_sombrelune": 1,
+        "aby_gorgath": 0.68,
+        "syl_lianne": 1,
+        "syl_brakk": 0.94,
+        "for_rivet": 1,
+        "for_volta": 0.93,
+        "pri_basalte": 1,
+        "pri_ondine": 0.93,
+        "chr_varek": 0.68,
+        "chr_ombline": 1
+      }
+    },
+    {
+      "profile": "engaged",
+      "assumptions": {
+        "id": "engaged",
+        "playChance": 1,
+        "battlesPerDay": 20,
+        "stagesPerDay": 6,
+        "dailyChance": 1,
+        "dailyTierEssence": 300,
+        "objectivesChance": 1,
+        "expeditionChance": 1,
+        "towerFloorsPerDay": 1.5
+      },
+      "trajectories": 10000,
+      "collection": {
+        "day1": {
+          "mean": 10.56,
+          "p10": 9,
+          "median": 11,
+          "p90": 12
+        },
+        "day7": {
+          "mean": 22.31,
+          "p10": 20,
+          "median": 22,
+          "p90": 25
+        },
+        "day14": {
+          "mean": 29.19,
+          "p10": 27,
+          "median": 29,
+          "p90": 32
+        },
+        "day30": {
+          "mean": 34.71,
+          "p10": 33,
+          "median": 35,
+          "p90": 36
+        },
+        "day60": {
+          "mean": 36,
+          "p10": 36,
+          "median": 36,
+          "p90": 36
+        },
+        "day90": {
+          "mean": 36,
+          "p10": 36,
+          "median": 36,
+          "p90": 36
+        },
+        "day180": {
+          "mean": 36,
+          "p10": 36,
+          "median": 36,
+          "p90": 36
+        }
+      },
+      "essenceUnspent": {
+        "day30": {
+          "mean": 252.81,
+          "p10": 18,
+          "median": 92,
+          "p90": 912
+        },
+        "day90": {
+          "mean": 12968.59,
+          "p10": 7183,
+          "median": 13011,
+          "p90": 18463
+        },
+        "day180": {
+          "mean": 84542.44,
+          "p10": 78823,
+          "median": 84633,
+          "p90": 90109
+        },
+        "day240": {
+          "mean": 145021.19,
+          "p10": 139269,
+          "median": 145099,
+          "p90": 150613
+        }
+      },
+      "fragmentsUnspent": {
+        "day30": {
+          "mean": 738.23,
+          "p10": 122,
+          "median": 612,
+          "p90": 1603
+        },
+        "day90": {
+          "mean": 993.86,
+          "p10": 522,
+          "median": 792,
+          "p90": 1815
+        },
+        "day180": {
+          "mean": 2108.06,
+          "p10": 1633,
+          "median": 1907,
+          "p90": 2930
+        },
+        "day240": {
+          "mean": 2819.01,
+          "p10": 2345,
+          "median": 2618,
+          "p90": 3641
+        }
+      },
+      "resonance": {
+        "day7": {
+          "mean": 16,
+          "p10": 16,
+          "median": 16,
+          "p90": 16
+        },
+        "day30": {
+          "mean": 29.98,
+          "p10": 30,
+          "median": 30,
+          "p90": 30
+        },
+        "day90": {
+          "mean": 49,
+          "p10": 49,
+          "median": 49,
+          "p90": 49
+        },
+        "day180": {
+          "mean": 60,
+          "p10": 60,
+          "median": 60,
+          "p90": 60
+        }
+      },
+      "timeToFirstLegendary": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 2,
+        "p90": 7
+      },
+      "timeToChosenHero": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 7,
+        "p90": 22
+      },
+      "timeToFirstFullFactionSynergy": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 3,
+        "p90": 5
+      },
+      "timeToCompleteFaction": {
+        "solariens": {
+          "reachedShare": 1,
+          "p10": 13,
+          "median": 26,
+          "p90": 37
+        },
+        "abyssaux": {
+          "reachedShare": 1,
+          "p10": 15,
+          "median": 26,
+          "p90": 38
+        },
+        "sylvains": {
+          "reachedShare": 1,
+          "p10": 10,
+          "median": 17,
+          "p90": 30
+        },
+        "forges": {
+          "reachedShare": 1,
+          "p10": 9,
+          "median": 17,
+          "p90": 29
+        },
+        "primordiaux": {
+          "reachedShare": 1,
+          "p10": 10,
+          "median": 17,
+          "p90": 30
+        },
+        "chroniques": {
+          "reachedShare": 1,
+          "p10": 15,
+          "median": 26,
+          "p90": 37
+        }
+      },
+      "timeToFullCollection": {
+        "reachedShare": 1,
+        "p10": 26,
+        "median": 34,
+        "p90": 42
+      },
+      "pullsPerPlayer": {
+        "mean": 176.98
+      },
+      "duplicateRate": 0.86,
+      "pullsBeforeComplete": 176.98,
+      "pityActivationPerPull": {
+        "epic": 0.0184,
+        "legendary": 0.0029,
+        "mythic": 0.0042
+      },
+      "craftedPerPlayer": 6.82,
+      "bottleneckProbability": {
+        "droughtOver7PlayDays": 0.47,
+        "droughtOver14PlayDays": 0
+      },
+      "ownedAtDay30Probability": {
+        "sol_aureon": 1,
+        "sol_lysandre": 1,
+        "sol_seraphine": 1,
+        "sol_helior": 0.92,
+        "aby_nyx": 1,
+        "aby_morwen": 1,
+        "aby_kael": 1,
+        "aby_vesperine": 0.74,
+        "syl_ronceval": 1,
+        "syl_mycelia": 1,
+        "syl_faelis": 1,
+        "syl_orm": 0.91,
+        "for_bastion": 1,
+        "for_vex": 1,
+        "for_aria": 1,
+        "for_orea": 0.92,
+        "pri_ignis": 1,
+        "pri_zephyrine": 1,
+        "pri_tordak": 1,
+        "pri_astrae": 0.91,
+        "chr_tic": 1,
+        "chr_ilyane": 1,
+        "chr_selene": 1,
+        "chr_aevum": 0.75,
+        "sol_lumis": 1,
+        "sol_vestalis": 0.75,
+        "aby_sombrelune": 1,
+        "aby_gorgath": 0.91,
+        "syl_lianne": 1,
+        "syl_brakk": 1,
+        "for_rivet": 1,
+        "for_volta": 1,
+        "pri_basalte": 1,
+        "pri_ondine": 1,
+        "chr_varek": 0.91,
+        "chr_ombline": 1
+      }
+    },
+    {
+      "profile": "returning",
+      "assumptions": {
+        "id": "returning",
+        "playChance": 0.85,
+        "battlesPerDay": 8,
+        "stagesPerDay": 3,
+        "dailyChance": 0.9,
+        "dailyTierEssence": 150,
+        "objectivesChance": 0.85,
+        "expeditionChance": 0.4,
+        "towerFloorsPerDay": 0.5,
+        "inactive": [
+          10,
+          40
+        ]
+      },
+      "trajectories": 10000,
+      "collection": {
+        "day1": {
+          "mean": 9.3,
+          "p10": 8,
+          "median": 9,
+          "p90": 11
+        },
+        "day7": {
+          "mean": 18.4,
+          "p10": 15,
+          "median": 18,
+          "p90": 21
+        },
+        "day14": {
+          "mean": 20.58,
+          "p10": 18,
+          "median": 21,
+          "p90": 23
+        },
+        "day30": {
+          "mean": 20.58,
+          "p10": 18,
+          "median": 21,
+          "p90": 23
+        },
+        "day60": {
+          "mean": 31.51,
+          "p10": 29,
+          "median": 32,
+          "p90": 34
+        },
+        "day90": {
+          "mean": 35.57,
+          "p10": 35,
+          "median": 36,
+          "p90": 36
+        },
+        "day180": {
+          "mean": 36,
+          "p10": 36,
+          "median": 36,
+          "p90": 36
+        }
+      },
+      "essenceUnspent": {
+        "day30": {
+          "mean": 97.44,
+          "p10": 17,
+          "median": 91,
+          "p90": 192
+        },
+        "day90": {
+          "mean": 439.53,
+          "p10": 34,
+          "median": 308,
+          "p90": 1068
+        },
+        "day180": {
+          "mean": 6823.72,
+          "p10": 2080,
+          "median": 6386,
+          "p90": 11987
+        },
+        "day240": {
+          "mean": 24678.35,
+          "p10": 18856,
+          "median": 24706,
+          "p90": 30515
+        }
+      },
+      "fragmentsUnspent": {
+        "day30": {
+          "mean": 209.47,
+          "p10": 126,
+          "median": 210,
+          "p90": 291
+        },
+        "day90": {
+          "mean": 611.96,
+          "p10": 83,
+          "median": 425,
+          "p90": 1468
+        },
+        "day180": {
+          "mean": 1197.59,
+          "p10": 712,
+          "median": 1009,
+          "p90": 2010
+        },
+        "day240": {
+          "mean": 1763.14,
+          "p10": 1274,
+          "median": 1574,
+          "p90": 2578
+        }
+      },
+      "resonance": {
+        "day7": {
+          "mean": 11.26,
+          "p10": 10,
+          "median": 11,
+          "p90": 12
+        },
+        "day30": {
+          "mean": 12.29,
+          "p10": 11,
+          "median": 12,
+          "p90": 13
+        },
+        "day90": {
+          "mean": 24.58,
+          "p10": 22,
+          "median": 25,
+          "p90": 27
+        },
+        "day180": {
+          "mean": 39.1,
+          "p10": 38,
+          "median": 39,
+          "p90": 40
+        }
+      },
+      "timeToFirstLegendary": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 3,
+        "p90": 41
+      },
+      "timeToChosenHero": {
+        "reachedShare": 1,
+        "p10": 1,
+        "median": 40,
+        "p90": 67
+      },
+      "timeToFirstFullFactionSynergy": {
+        "reachedShare": 1,
+        "p10": 2,
+        "median": 4,
+        "p90": 7
+      },
+      "timeToCompleteFaction": {
+        "solariens": {
+          "reachedShare": 1,
+          "p10": 51,
+          "median": 73,
+          "p90": 92
+        },
+        "abyssaux": {
+          "reachedShare": 1,
+          "p10": 53,
+          "median": 73,
+          "p90": 92
+        },
+        "sylvains": {
+          "reachedShare": 1,
+          "p10": 45,
+          "median": 57,
+          "p90": 78
+        },
+        "forges": {
+          "reachedShare": 1,
+          "p10": 44,
+          "median": 57,
+          "p90": 78
+        },
+        "primordiaux": {
+          "reachedShare": 1,
+          "p10": 45,
+          "median": 58,
+          "p90": 78
+        },
+        "chroniques": {
+          "reachedShare": 1,
+          "p10": 53,
+          "median": 73,
+          "p90": 91
+        }
+      },
+      "timeToFullCollection": {
+        "reachedShare": 1,
+        "p10": 72,
+        "median": 86,
+        "p90": 98
+      },
+      "pullsPerPlayer": {
+        "mean": 175.73
+      },
+      "duplicateRate": 0.86,
+      "pullsBeforeComplete": 175.73,
+      "pityActivationPerPull": {
+        "epic": 0.0184,
+        "legendary": 0.0028,
+        "mythic": 0.0044
+      },
+      "craftedPerPlayer": 6.96,
+      "bottleneckProbability": {
+        "droughtOver7PlayDays": 0.76,
+        "droughtOver14PlayDays": 0.16
+      },
+      "ownedAtDay30Probability": {
+        "sol_aureon": 1,
+        "sol_lysandre": 0.63,
+        "sol_seraphine": 1,
+        "sol_helior": 0.25,
+        "aby_nyx": 1,
+        "aby_morwen": 0.62,
+        "aby_kael": 0.44,
+        "aby_vesperine": 0.09,
+        "syl_ronceval": 1,
+        "syl_mycelia": 0.61,
+        "syl_faelis": 0.44,
+        "syl_orm": 0.25,
+        "for_bastion": 1,
+        "for_vex": 0.59,
+        "for_aria": 0.44,
+        "for_orea": 0.25,
+        "pri_ignis": 1,
+        "pri_zephyrine": 0.6,
+        "pri_tordak": 0.43,
+        "pri_astrae": 0.25,
+        "chr_tic": 1,
+        "chr_ilyane": 0.59,
+        "chr_selene": 0.42,
+        "chr_aevum": 0.09,
+        "sol_lumis": 0.99,
+        "sol_vestalis": 0.09,
+        "aby_sombrelune": 0.98,
+        "aby_gorgath": 0.25,
+        "syl_lianne": 0.59,
+        "syl_brakk": 0.43,
+        "for_rivet": 0.97,
+        "for_volta": 0.44,
+        "pri_basalte": 0.59,
+        "pri_ondine": 0.44,
+        "chr_varek": 0.26,
+        "chr_ombline": 0.58
+      }
+    }
+  ],
+  "runtimeMs": {
+    "combat": 4785,
+    "total": 24909
+  },
+  "disclaimer": "Simulated engagement profiles are assumptions, not player data."
+}
